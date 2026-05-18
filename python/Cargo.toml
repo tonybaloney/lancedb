@@ -17,7 +17,7 @@ crate-type = ["cdylib"]
 arrow = { version = "55.1", features = ["pyarrow"] }
 lancedb = { path = "../rust/lancedb", default-features = false }
 env_logger.workspace = true
-pyo3 = { version = "0.24", features = ["extension-module", "abi3-py39"] }
+pyo3 = { version = "0.24", features = ["extension-module"] }
 pyo3-async-runtimes = { version = "0.24", features = [
     "attributes",
     "tokio-runtime",
@@ -29,7 +29,6 @@ tokio = { version = "1.40", features = ["sync"] }
 [build-dependencies]
 pyo3-build-config = { version = "0.24", features = [
     "extension-module",
-    "abi3-py39",
 ] }
 
 [features]
